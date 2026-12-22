@@ -1,0 +1,621 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RIVET E-commerce — Complete E-commerce Growth & Marketplace Management Partner</title>
+  <meta name="description" content="You Build the Business. We Build Your Online Growth. Complete marketplace management across Amazon, Flipkart, Meesho, Myntra, JioMart & Shopify." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            rivet: {
+              navy: '#0B132B',
+              slate: '#1C2541',
+              cobalt: '#1D4ED8',
+              accent: '#2563EB',
+              emerald: '#059669',
+              surface: '#F8FAFC',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="{% static 'core/css/styles.css' %}">
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 group">
+  <img src="{% static 'core/images/logo.png' %}" alt="RIVET E-commerce Logo" class="h-10 w-auto object-contain">
+  <div class="leading-none">
+    <span class="font-display font-extrabold text-xl tracking-tight text-rivet-navy block">RIVET</span>
+    <span class="text-[10px] font-semibold tracking-[0.18em] text-slate-500 uppercase block mt-0.5">E-commerce Growth</span>
+  </div>
+</a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#what-we-do" class="hover:text-rivet-navy transition-colors">What We Do</a>
+        <a href="#services" class="hover:text-rivet-navy transition-colors">Services</a>
+        <a href="#platforms" class="hover:text-rivet-navy transition-colors">Platforms</a>
+        <a href="#why-rivet" class="hover:text-rivet-navy transition-colors">Why RIVET</a>
+        <a href="#process" class="hover:text-rivet-navy transition-colors">Process</a>
+        <a href="#philosophy" class="hover:text-rivet-navy transition-colors">Philosophy</a>
+      </nav>
+
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="#consultation" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-rivet-navy hover:bg-blue-700 text-white text-sm font-semibold transition-all shadow-sm">
+          Let's Grow Your Business
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold tracking-wider text-slate-800 hover:bg-slate-50">
+        MENU ☰
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-2">
+      <a href="#what-we-do" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">02. What We Do</a>
+      <a href="#services" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">03. Our Services</a>
+      <a href="#platforms" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">04. Platforms</a>
+      <a href="#who-we-help" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">05. Who We Help</a>
+      <a href="#why-rivet" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">06. Why RIVET</a>
+      <a href="#process" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">07. Our Process</a>
+      <a href="#philosophy" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">08. Our Philosophy</a>
+      <div class="pt-3">
+        <a href="#consultation" class="block w-full text-center px-4 py-3 rounded-lg bg-rivet-navy text-white text-sm font-semibold">Let's Grow Your Business →</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 01. HERO SECTION -->
+  <section id="top" class="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white pt-14 pb-20 lg:pt-20 lg:pb-28 border-b border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-blue-800 text-xs font-semibold tracking-wider uppercase mb-6">
+            <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+            Your E-Commerce Growth Partner
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.4rem] text-rivet-navy tracking-tight leading-[1.12]">
+            You Build the Business. <br class="hidden sm:inline" />
+            <span class="text-blue-700">We Build Your Online Growth.</span>
+          </h1>
+
+          <p class="mt-6 text-lg sm:text-xl text-slate-600 leading-relaxed max-w-2xl">
+            We help brands launch, manage and grow their businesses across leading e-commerce marketplaces. From account management and product listings to advertising and daily operations, we handle the work behind your online business.
+          </p>
+
+          <div class="mt-7 flex flex-wrap items-center gap-2">
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 mr-1">Managed Channels:</span>
+            {% for p in platforms %}
+              <span class="px-3 py-1 rounded-md bg-white border border-slate-200 text-xs font-semibold text-slate-700 shadow-2xs">{{ p.name }}</span>
+            {% endfor %}
+          </div>
+
+          <div class="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a href="#consultation" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-rivet-navy hover:bg-blue-700 text-white font-semibold text-base transition-all shadow-md">
+              Let's Grow Your Business
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#services" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold text-base transition-colors">
+              Explore Our Services
+            </a>
+          </div>
+
+          <p class="mt-6 text-xs text-slate-500 flex items-center gap-2">
+            <svg class="w-4 h-4 text-emerald-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            100% client-owned seller accounts & revenue. Dedicated marketplace operations management.
+          </p>
+        </div>
+
+        <!-- Operations Command Visual -->
+        <div class="lg:col-span-5">
+          <div class="bg-rivet-navy rounded-2xl p-6 sm:p-7 text-white shadow-xl border border-slate-800">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+              <div>
+                <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-blue-400">Operations Control Center</p>
+                <p class="font-display font-bold text-base text-white mt-0.5">Your Marketplace Backend</p>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 text-xs font-medium">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                Active Management
+              </span>
+            </div>
+
+            <div class="mt-5 space-y-3.5">
+              <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 flex items-start justify-between gap-3">
+                <div>
+                  <p class="text-xs font-semibold text-white">01. Account Health & Compliance</p>
+                  <p class="text-xs text-slate-400 mt-0.5">Daily policy checks, SLA tracking & seller score protection</p>
+                </div>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 shrink-0">Monitored</span>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 flex items-start justify-between gap-3">
+                <div>
+                  <p class="text-xs font-semibold text-white">02. Catalog SEO & A+ Brand Content</p>
+                  <p class="text-xs text-slate-400 mt-0.5">Keyword-indexed titles, infographics & storefront merchandising</p>
+                </div>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 shrink-0">Optimized</span>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 flex items-start justify-between gap-3">
+                <div>
+                  <p class="text-xs font-semibold text-white">03. Sponsored Ads & Bid Management</p>
+                  <p class="text-xs text-slate-400 mt-0.5">Structured keyword targeting, ACOS control & budget pacing</p>
+                </div>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 shrink-0">Managed</span>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 flex items-start justify-between gap-3">
+                <div>
+                  <p class="text-xs font-semibold text-white">04. Order & Inventory Coordination</p>
+                  <p class="text-xs text-slate-400 mt-0.5">Stock replenishment alerts, dispatch sync & report reviews</p>
+                </div>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 shrink-0">Aligned</span>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+              <span>Account & Revenue Ownership: <strong class="text-white">100% Yours</strong></span>
+              <span class="text-blue-400 font-semibold">RIVET Ops Team</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. INTRODUCTION — WHAT WE DO -->
+  <section id="what-we-do" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-6">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-700">02 · What We Do</p>
+          <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-rivet-navy tracking-tight leading-tight">
+            Your Marketplace Business, Managed by Experts.
+          </h2>
+          <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed">
+            Selling online is more than just uploading products. It takes consistent management, the right strategy, attractive product listings, advertising, inventory coordination and regular performance monitoring.
+          </p>
+          <p class="mt-4 text-base sm:text-lg font-medium text-rivet-navy">
+            That's where RIVET comes in.
+          </p>
+          <p class="mt-4 text-base text-slate-600 leading-relaxed">
+            We work alongside your business to manage the complete e-commerce process, helping you build a stronger marketplace presence, reach more potential customers and create opportunities for sustainable growth.
+          </p>
+          <div class="mt-7 p-4 rounded-xl bg-slate-50 border-l-4 border-blue-700">
+            <p class="font-display font-bold text-rivet-navy text-base">
+              You focus on your products and business. We take care of your online marketplace operations.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3 Core Ownership & Governance Principles -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center font-display font-bold text-sm shrink-0">01</div>
+              <div>
+                <h3 class="font-display font-bold text-lg text-rivet-navy">Dedicated Account Operations — Not a Reseller</h3>
+                <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+                  RIVET manages your brand's own seller accounts. We do not sell our own competing products—our sole focus is building and operating your marketplace channels.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center font-display font-bold text-sm shrink-0">02</div>
+              <div>
+                <h3 class="font-display font-bold text-lg text-rivet-navy">100% Ownership of Accounts, Products & Revenue</h3>
+                <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+                  You retain complete ownership and control of your seller accounts, brand assets, inventory, and direct marketplace payouts at every stage.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center font-display font-bold text-sm shrink-0">03</div>
+              <div>
+                <h3 class="font-display font-bold text-lg text-rivet-navy">Real Execution Over Exaggerated Promises</h3>
+                <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+                  We never promise unrealistic overnight multipliers or guaranteed rankings. Instead, we execute disciplined improvements in visibility, catalog quality, ads, and operations that build real business growth.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. SERVICES — WHAT WE HANDLE -->
+  <section id="services" class="py-20 lg:py-24 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-700">03 · Our Services</p>
+        <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-rivet-navy tracking-tight">
+          Everything Your Online Business Needs. One Growth Partner.
+        </h2>
+        <p class="mt-4 text-base text-slate-600">
+          Six coordinated operational pillars designed to take daily marketplace execution off your plate.
+        </p>
+      </div>
+
+      <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {% for service in services %}
+        <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-2xs hover:shadow-md hover:border-blue-300 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="text-xs font-bold tracking-widest text-blue-700 bg-blue-50 px-2.5 py-1 rounded-md">{{ service.num }}</span>
+              <span class="text-[11px] font-medium text-slate-500">{{ service.tag }}</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-rivet-navy">{{ service.title }}</h3>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">{{ service.desc }}</p>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. MARKETPLACE PLATFORMS -->
+  <section id="platforms" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-700">04 · Marketplace Platforms</p>
+          <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-rivet-navy tracking-tight">
+            One Partner. Multiple Marketplaces.
+          </h2>
+          <p class="mt-3 text-base text-slate-600 max-w-2xl">
+            Your customers are shopping across different platforms. Your business should be there too. Select a channel below to see how RIVET manages it.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-10 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        {% for p in platforms %}
+        <button type="button" onclick="selectPlatform('{{ p.id }}')" id="btn-{{ p.id }}"
+          class="platform-card text-left p-5 rounded-xl border {% if forloop.first %}border-blue-600 bg-blue-50/40 ring-2 ring-blue-600/20{% else %}border-slate-200 bg-white{% endif %} hover:border-blue-500 transition-all">
+          <span class="font-display font-extrabold text-lg text-rivet-navy block">{{ p.name }}</span>
+          <span class="text-xs text-slate-500 mt-1 block">{{ p.role }}</span>
+        </button>
+        {% endfor %}
+      </div>
+
+      <div id="platform-detail-panel" class="mt-6 p-6 sm:p-8 rounded-2xl bg-slate-900 text-white flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div>
+          <span id="platform-detail-badge" class="inline-block text-[11px] font-semibold uppercase tracking-widest text-blue-300 bg-blue-500/15 px-3 py-1 rounded-full">
+            Seller Central & FBA
+          </span>
+          <h3 id="platform-detail-title" class="mt-3 font-display font-bold text-2xl text-white">Amazon Marketplace Management</h3>
+          <p id="platform-detail-desc" class="mt-2 text-sm sm:text-base text-slate-300 max-w-3xl leading-relaxed">
+            A+ Brand Content, Sponsored Products & Brands, Buy Box hygiene, FBA replenishment planning, and account health protection.
+          </p>
+        </div>
+        <a href="#consultation" class="shrink-0 inline-flex items-center justify-center px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition-colors">
+          Discuss This Channel →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. WHO WE WORK WITH -->
+  <section id="who-we-help" class="py-20 lg:py-24 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-700">05 · Who We Work With</p>
+        <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-rivet-navy tracking-tight">
+          Whether You're Starting Online or Already Selling, We're Here to Help.
+        </h2>
+      </div>
+
+      <div class="mt-12 grid md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-2xl p-8 sm:p-10 border border-slate-200 shadow-2xs flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold uppercase tracking-wider">
+              Launch & Foundation
+            </span>
+            <h3 class="mt-4 font-display font-extrabold text-2xl text-rivet-navy">New to E-commerce?</h3>
+            <p class="mt-3 text-base text-slate-600 leading-relaxed">
+              Have a product but don't know where to start? We help you establish your online marketplace presence, set up your operations and prepare your products for selling online.
+            </p>
+            <ul class="mt-6 space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Authorized seller onboarding & compliance readiness</li>
+              <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Initial catalog creation, SEO titles & product imagery</li>
+              <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Structured launch workflow without needing an in-house team</li>
+            </ul>
+          </div>
+          <div class="mt-8 pt-6 border-t border-slate-100">
+            <a href="#consultation" onclick="presetStatus('new_seller')" class="inline-flex items-center gap-2 text-sm font-bold text-blue-700 hover:text-blue-900">
+              Start Your Online Launch →
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 sm:p-10 border border-slate-200 shadow-2xs flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold uppercase tracking-wider">
+              Optimization & Scale
+            </span>
+            <h3 class="mt-4 font-display font-extrabold text-2xl text-rivet-navy">Already Selling Online?</h3>
+            <p class="mt-3 text-base text-slate-600 leading-relaxed">
+              Want better management, optimized listings, improved advertising and more structured operations? We help you take your existing marketplace business forward.
+            </p>
+            <ul class="mt-6 space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Full account audit to identify listing & ad inefficiencies</li>
+              <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>A+ content upgrades & disciplined PPC budget management</li>
+              <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Multi-marketplace expansion across Amazon, Flipkart & more</li>
+            </ul>
+          </div>
+          <div class="mt-8 pt-6 border-t border-slate-100">
+            <a href="#consultation" onclick="presetStatus('existing_seller')" class="inline-flex items-center gap-2 text-sm font-bold text-blue-700 hover:text-blue-900">
+              Request an Account Audit →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. WHY RIVET? -->
+  <section id="why-rivet" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-700">06 · Why RIVET?</p>
+        <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-rivet-navy tracking-tight">
+          We Don't Just Manage Accounts. We Work on Your Business Goals.
+        </h2>
+      </div>
+
+      <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60">
+          <h3 class="font-display font-bold text-lg text-rivet-navy">Dedicated Account Management</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">A dedicated executive to coordinate and manage your marketplace operations.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60">
+          <h3 class="font-display font-bold text-lg text-rivet-navy">Complete Transparency</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Clear communication, regular updates and performance reporting.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60">
+          <h3 class="font-display font-bold text-lg text-rivet-navy">Strategy-Led Execution</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Decisions guided by marketplace data, business objectives and performance.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60">
+          <h3 class="font-display font-bold text-lg text-rivet-navy">Creative Meets Commerce</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Combining product presentation, marketing and marketplace management.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60 sm:col-span-2 lg:col-span-2">
+          <h3 class="font-display font-bold text-lg text-rivet-navy">One Team, Multiple Solutions</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Your marketplace activities managed through one coordinated team—eliminating the friction of juggling separate freelancers for listings, ads, design, and operations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07. HOW WE WORK -->
+  <section id="process" class="py-20 lg:py-24 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-700">07 · How We Work</p>
+        <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-rivet-navy tracking-tight">
+          A Simple Process. A Stronger Online Business.
+        </h2>
+      </div>
+
+      <div class="mt-12 grid md:grid-cols-5 gap-5">
+        {% for step_num, step_title, step_desc in workflow_steps %}
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-2xs">
+          <span class="w-9 h-9 rounded-lg bg-rivet-navy text-white font-display font-bold text-sm inline-flex items-center justify-center">{{ step_num }}</span>
+          <h3 class="mt-5 font-display font-bold text-base text-rivet-navy">{{ step_title }}</h3>
+          <p class="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">{{ step_desc }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- 08. OUR PHILOSOPHY -->
+  <section id="philosophy" class="py-24 lg:py-28 bg-rivet-navy text-white relative overflow-hidden">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+      <p class="text-xs font-bold uppercase tracking-[0.22em] text-blue-400">08 · The RIVET Approach</p>
+      <h2 class="mt-4 font-display font-extrabold text-3xl sm:text-5xl tracking-tight leading-tight">
+        Great Products Deserve Better Marketplaces.
+      </h2>
+      <p class="mt-7 text-lg sm:text-xl text-slate-300 leading-relaxed">
+        A product can have great potential, but reaching the right customers takes the right strategy, visibility and consistent execution.
+      </p>
+      <p class="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed">
+        We believe e-commerce growth is built through everyday improvements — better listings, smarter advertising, efficient operations and a better customer experience. At RIVET, we bring these pieces together to help businesses move forward.
+      </p>
+      <div class="mt-10 pt-8 border-t border-slate-800">
+        <p class="font-display font-bold text-xl sm:text-2xl text-white tracking-tight">
+          Your Marketplace. Our Management. <span class="text-blue-400">Shared Growth.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09. CONSULTATION LEAD FORM & FINAL CTA -->
+  <section id="consultation" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-700">09 · Let's Start a Conversation</p>
+          <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-rivet-navy tracking-tight leading-tight">
+            Ready to Take Your Business Online — and Further?
+          </h2>
+          <p class="mt-4 text-base text-slate-600 leading-relaxed">
+            Let's discuss your business, understand your goals and build an e-commerce strategy that works for you.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <a href="https://wa.me/919999999999?text=Hi%20RIVET%20Team%2C%20I%20would%20like%20to%20discuss%20marketplace%20management%20for%20my%20business."
+               target="_blank" rel="noopener"
+               class="flex items-center justify-between p-4 rounded-xl border border-emerald-200 bg-emerald-50/70 hover:bg-emerald-50 transition-colors group">
+              <div>
+                <p class="font-display font-bold text-sm text-slate-900">Talk to Our Team on WhatsApp</p>
+                <p class="text-xs text-slate-600">Quick response for product & marketplace inquiries</p>
+              </div>
+              <span class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-semibold">WhatsApp →</span>
+            </a>
+
+            <a href="mailto:rivetnextgen@gmail.com?subject=E-commerce%20Consultation%20Inquiry"
+               class="flex items-center justify-between p-4 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100/80 transition-colors">
+              <div>
+                <p class="font-display font-bold text-sm text-slate-900">Direct Business Email</p>
+                <p class="text-xs text-slate-600">rivetnextgen@gmail.com</p>
+              </div>
+              <span class="text-xs font-semibold text-blue-700">Send Email →</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Django-Backed Lead Generation Form -->
+        <div class="lg:col-span-7">
+          <div class="bg-slate-50 rounded-2xl p-6 sm:p-10 border border-slate-200 shadow-sm">
+            <div class="mb-6">
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-blue-700">Free E-commerce Consultation</span>
+              <h3 class="mt-1 font-display font-extrabold text-2xl text-rivet-navy">Get a Free E-commerce Consultation</h3>
+              <p class="text-sm text-slate-600 mt-1">Share a few details about your products and goals. Our team will review and reach out with a tailored roadmap.</p>
+            </div>
+
+            <form id="consultation-form" method="post" action="{% url 'core:submit_consultation' %}" class="space-y-5">
+              {% csrf_token %}
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="id_full_name" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Name *</label>
+                  <input type="text" id="id_full_name" name="full_name" required placeholder="Your full name"
+                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15" />
+                </div>
+                <div>
+                  <label for="id_business_name" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Business / Brand Name *</label>
+                  <input type="text" id="id_business_name" name="business_name" required placeholder="e.g. Apex Homeware"
+                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="id_phone_number" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Phone Number *</label>
+                  <input type="tel" id="id_phone_number" name="phone_number" required placeholder="+91 98XXX XXXXX"
+                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15" />
+                </div>
+                <div>
+                  <label for="id_selling_status" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Current Selling Status *</label>
+                  <select id="id_selling_status" name="selling_status" required
+                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15">
+                    <option value="new_seller">New to E-commerce (Have products, need setup)</option>
+                    <option value="existing_seller">Already Selling Online (Need better management & growth)</option>
+                    <option value="brand_manufacturer">Manufacturer / Brand Owner exploring online channels</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="id_interested_marketplace" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Interested Marketplace *</label>
+                <select id="id_interested_marketplace" name="interested_marketplace" required
+                  class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15">
+                  <option value="multi_channel">Multi-Channel Strategy (Recommended)</option>
+                  <option value="amazon">Amazon</option>
+                  <option value="flipkart">Flipkart</option>
+                  <option value="meesho">Meesho</option>
+                  <option value="myntra">Myntra</option>
+                  <option value="jiomart">JioMart</option>
+                  <option value="shopify">Shopify D2C Store</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="id_message" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Message / Business Requirements</label>
+                <textarea id="id_message" name="message" rows="3" placeholder="Tell us about your product category, number of SKUs, or current marketplace challenges..."
+                  class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15"></textarea>
+              </div>
+
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <button type="submit" id="submit-btn" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-rivet-navy hover:bg-blue-700 text-white font-semibold text-sm sm:text-base transition-all shadow-sm cursor-pointer">
+                  Get Started Today
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                </button>
+              </div>
+            </form>
+
+            <!-- Confirmation Box -->
+            <div id="form-success" class="hidden mt-6 p-6 rounded-xl bg-white border border-emerald-200">
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold shrink-0">✓</div>
+                <div>
+                  <h4 class="font-display font-bold text-base text-rivet-navy">Consultation Request Recorded</h4>
+                  <p id="success-summary" class="text-sm text-slate-600 mt-1"></p>
+                  <div class="mt-4 flex flex-wrap gap-3">
+                    <a id="whatsapp-handoff" href="#" target="_blank" rel="noopener" class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">
+                      Continue on WhatsApp →
+                    </a>
+                    <button type="button" onclick="resetConsultationForm()" class="px-4 py-2 rounded-lg border border-slate-300 text-slate-700 text-xs font-semibold hover:bg-slate-50">
+                      Submit Another Inquiry
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FOOTER -->
+  <footer class="bg-rivet-navy text-slate-400 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-slate-800">
+        <div>
+          <span class="font-display font-extrabold text-xl text-white tracking-tight">RIVET E-commerce</span>
+          <p class="mt-2 text-sm text-slate-400 max-w-md">
+            Your trusted partner for marketplace management and e-commerce growth.
+          </p>
+          <p class="mt-2 text-xs text-slate-400">
+            Email: <a href="mailto:rivetnextgen@gmail.com" class="text-blue-400 hover:underline">rivetnextgen@gmail.com</a>
+          </p>
+        </div>
+
+        <nav class="flex flex-wrap gap-6 text-sm font-medium text-slate-300">
+          <a href="#services" class="hover:text-white transition-colors">Services</a>
+          <a href="#platforms" class="hover:text-white transition-colors">Platforms</a>
+          <a href="#what-we-do" class="hover:text-white transition-colors">About Us</a>
+          <a href="#consultation" class="hover:text-white transition-colors">Contact</a>
+        </nav>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© {% now "Y" %} RIVET E-commerce. All rights reserved.</p>
+        <p class="font-medium text-slate-300 italic">Your Marketplace. Our Management. Shared Growth.</p>
+      </div>
+    </div>
+  </footer>
+
+  {{ platforms|json_script:"platforms-data" }}
+  <script src="{% static 'core/js/main.js' %}"></script>
+</body>
+</html>
